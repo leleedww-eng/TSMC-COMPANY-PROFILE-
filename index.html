@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TSMC - Global Leader in Semiconductor Foundry</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <style>
+      :root {
+        --tsmc-red: #dc3545;
+        --tsmc-dark: #1a1a1a;
+      }
+      body {
+        font-family: "Segoe UI", sans-serif;
+        color: #333;
+        line-height: 1.6;
+      }
+      .hero-section {
+        background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=2048");
+        background-size: cover;
+        background-position: center;
+        color: white;
+        padding: 140px 0;
+      }
+      .section-title {
+        border-left: 6px solid var(--tsmc-red);
+        padding-left: 15px;
+        font-weight: 800;
+        text-transform: uppercase;
+      }
+      .feature-box {
+        padding: 30px;
+        border-radius: 20px;
+        background: #fff;
+        transition: 0.4s;
+        height: 100%;
+        border: 1px solid #eee;
+      }
+      .feature-box:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        border-color: var(--tsmc-red);
+      }
+      .stat-card {
+        background: var(--tsmc-dark);
+        color: white;
+        border-radius: 20px;
+        padding: 40px;
+        text-align: center;
+      }
+      .stat-number {
+        font-size: 3rem;
+        font-weight: 800;
+        color: var(--tsmc-red);
+      }
+      .bg-light-custom {
+        background-color: #f8f9fa;
+      }
+      .credit-section {
+        background-color: #111;
+        color: #666;
+        font-size: 0.85rem;
+        padding: 20px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-danger" href="#">TSMC</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link px-3" href="#home">Beranda</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="#about">Tentang Kami</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="#tech-manuf">Teknologi</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="#esg">ESG & Budaya</a></li>
+            <li class="nav-item"><a class="nav-link px-3 text-white bg-danger rounded-pill ms-lg-3" href="katalog.html">Katalog Produk</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header id="home" class="hero-section text-center">
+      <div class="container">
+        <h1 class="display-2 fw-bold mb-4">Masa Depan Nanometer Dimulai Di Sini</h1>
+        <p class="lead mb-5 fs-4">Pengecoran semikonduktor mandiri terbesar di dunia, menghadirkan platform teknologi terdepan bagi 522 pelanggan global.</p>
+        <div class="d-flex justify-content-center gap-3">
+          <a href="katalog.html" class="btn btn-danger btn-lg rounded-pill px-5 shadow">Katalog Chipset</a>
+          <a href="#about" class="btn btn-outline-light btn-lg rounded-pill px-5">Profil Perusahaan</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="about" class="container py-5 my-5">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <h2 class="section-title mb-4">Profil Korporat & Visi Strategis</h2>
+          <p>Didirikan pada tahun 1987 dan bermarkas di Hsinchu Science Park, Taiwan, TSMC memelopori model bisnis <em>pure-play foundry</em>. Kami memproduksi sirkuit terpadu untuk pasar smartphone, HPC, IoT, dan otomotif.</p>
+          <p>Pada tahun 2024, TSMC memproduksi 11.878 produk berbeda menggunakan 288 teknologi proses untuk melayani 522 pelanggan global.</p>
+
+          <h5 class="fw-bold text-danger mt-4">Kapasitas & Fasilitas Manufaktur</h5>
+          <p>Kapasitas tahunan mencapai sekitar 17 juta wafer setara 12 inci. Fasilitas kami meliputi GIGAFAB® di Taiwan, serta ekspansi di Arizona (AS), Kumamoto (Jepang), dan Dresden (Jerman).</p>
+
+          <div class="mt-4">
+            <button class="btn btn-danger rounded-pill px-4 shadow" data-bs-toggle="modal" data-bs-target="#modalFinancial"><i class="bi bi-graph-up-arrow me-2"></i>Financial Highlights 2024</button>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="stat-card shadow-lg">
+            <div class="mb-4">
+              <div class="stat-number">83RB+</div>
+              <p class="small text-uppercase fw-bold text-muted">Karyawan Global</p>
+            </div>
+            <div class="mb-4">
+              <div class="stat-number">17JT</div>
+              <p class="small text-uppercase fw-bold text-muted">Wafer per Tahun</p>
+            </div>
+            <div>
+              <div class="stat-number">US$20M+</div>
+              <p class="small text-uppercase fw-bold text-muted">Investasi Global JASM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tech-manuf" class="bg-light-custom py-5">
+      <div class="container py-5">
+        <h2 class="section-title mb-5">Teknologi & Operasi Canggih</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="feature-box border-top border-danger border-4">
+              <i class="bi bi-cpu display-5 text-danger mb-3"></i>
+              <h5 class="fw-bold">Node Terdepan (A14 & A16™)</h5>
+              <p class="small text-muted">Teknologi nanosheet dengan Super Power Rail untuk solusi daya sisi belakang terbaik di kelas HPC dan AI.</p>
+              <a href="node.html" class="btn btn-sm btn-outline-danger rounded-pill mt-auto">Detail Node</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature-box border-top border-primary border-4">
+              <i class="bi bi-robot display-5 text-primary mb-3"></i>
+              <h5 class="fw-bold">Operasi Cerdas GIGAFAB®</h5>
+              <p class="small text-muted">Optimalisasi kinerja teknik melalui operasi manufaktur yang tangkas dan cerdas (Agile and Intelligent Operations).</p>
+              <a href="euv.html" class="btn btn-sm btn-outline-primary rounded-pill mt-auto">Studi EUV</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature-box border-top border-warning border-4">
+              <i class="bi bi-layers display-5 text-warning mb-3"></i>
+              <h5 class="fw-bold">3DFabric™ & OIP</h5>
+              <p class="small text-muted">Akses ke Open Innovation Platform® (OIP) untuk mempercepat desain IC melalui layanan Advanced Packaging.</p>
+              <a href="packaging.html" class="btn btn-sm btn-outline-warning rounded-pill mt-auto text-dark">Detail 3D</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="esg" class="container py-5 my-5">
+      <h2 class="section-title mb-5">ESG & Komitmen Yayasan</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card border-0 shadow-sm p-4 h-100">
+            <h5 class="fw-bold text-success mb-3"><i class="bi bi-leaf me-2"></i>Keberlanjutan & Lingkungan</h5>
+            <p class="small text-muted">TSMC aktif mempromosikan Gedung Hijau dan efisiensi energi untuk AI melalui laporan keberlanjutan internasional.</p>
+            <div class="mt-3">
+              <h6 class="small fw-bold">Pilar Yayasan Amal TSMC:</h6>
+              <ul class="small text-muted">
+                <li>Merawat lansia dan mempromosikan bakti kepada orang tua (filial piety).</li>
+                <li>Melindungi lingkungan dan membantu golongan kurang mampu.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card border-0 shadow-sm p-4 h-100 bg-dark text-white">
+            <h5 class="fw-bold text-danger mb-3"><i class="bi bi-building me-2"></i>Tata Kelola & Budaya</h5>
+            <p class="small">Transparansi penuh melalui Dewan Direksi, komite khusus, manajemen risiko, dan audit internal berkala.</p>
+            <ul class="small mt-3">
+              <li>Museum Inovasi TSMC: Menampilkan kontribusi IC pada ekonomi Taiwan.</li>
+              <li>Yayasan Pendidikan: Mendukung pemuda melalui platform edukasi dan seni.</li>
+              <li>Nilai Inti: Mengedepankan integritas dan inklusivitas tempat kerja.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-dark text-white pt-5 pb-3">
+      <div class="container">
+        <div class="row g-5 border-bottom border-secondary pb-4">
+          <div class="col-lg-6">
+            <h5 class="fw-bold text-danger mb-4">Corporate Headquarters</h5>
+            <p class="small mb-1"><i class="bi bi-geo-alt-fill text-danger me-2"></i> No. 1, Hsin-Chu Science Park, Hsinchu 300-091, Taiwan, R.O.C.</p>
+            <p class="small mb-1"><i class="bi bi-globe me-2 text-danger"></i> www.tsmc.com</p>
+            <p class="small text-muted mt-3">Listed on TWSE (2330) and NYSE (TSM).</p>
+          </div>
+          <div class="col-lg-6 text-lg-end">
+            <h5 class="fw-bold mb-4">Technical Support (Indonesia)</h5>
+            <p class="small mb-1">
+              <i class="bi bi-whatsapp text-success me-2"></i>
+              <a href="https://wa.me/628973097742" class="text-white text-decoration-none">+62 897-309-7742</a>
+            </p>
+            <p class="small">
+              <i class="bi bi-envelope-fill text-danger me-2"></i>
+              <a href="mailto:lele.edww@gmail.com" class="text-white text-decoration-none">lele.edww@gmail.com</a>
+            </p>
+          </div>
+        </div>
+        <div class="text-center pt-4">
+          <p class="small text-muted mb-0">&copy; 2026 Taiwan Semiconductor Manufacturing Company Limited. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <section class="credit-section text-center">
+      <div class="container">
+        <span class="fw-bold text-white-50">Created by Anthony Leo</span>
+      </div>
+    </section>
+
+    <div class="modal fade" id="modalFinancial" tabindex="-1">
+      <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content shadow-lg">
+          <div class="modal-header bg-dark text-white">
+            <h5 class="modal-title fw-bold">Financial Highlights 2024 (Unit: NT$ thousands)</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body bg-light p-4">
+            <div class="table-responsive">
+              <table class="table table-hover align-middle bg-white rounded shadow-sm">
+                <thead class="table-dark">
+                  <tr>
+                    <th>Metrik</th>
+                    <th class="text-end">2024</th>
+                    <th class="text-end">2023</th>
+                    <th class="text-center">Perubahan</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Net Revenue</strong></td>
+                    <td class="text-end">2,894,307,699</td>
+                    <td class="text-end">2,161,735,841</td>
+                    <td class="text-center text-success">+34%</td>
+                  </tr>
+                  <tr>
+                    <td>Gross Profit</td>
+                    <td class="text-end">1,624,353,564</td>
+                    <td class="text-end">1,175,110,628</td>
+                    <td class="text-center text-success">+38%</td>
+                  </tr>
+                  <tr class="table-success">
+                    <td><strong>Net Income</strong></td>
+                    <td class="text-end">1,172,431,759</td>
+                    <td class="text-end">837,767,517</td>
+                    <td class="text-center text-success">+40%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
